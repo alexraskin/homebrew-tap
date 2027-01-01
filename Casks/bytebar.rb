@@ -7,7 +7,7 @@ cask "bytebar" do
   desc "Menu bar network usage monitor"
   homepage "https://github.com/alexraskin/ByteBar"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "ByteBar.app"
 end
