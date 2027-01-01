@@ -1,6 +1,6 @@
 cask "bytebar" do
-  version "0.0.4"
-  sha256 "99f0efaf0b45e33e79036d7684466521ddbe17c7bf6236b6e1d940f8d6522430"
+  version "0.0.5"
+  sha256 "9c39328c49340e1a2ef2e4b315fe896dc54f4f117575a1d273b3467fd73260cf"
 
   url "https://github.com/alexraskin/ByteBar/releases/download/v#{version}/ByteBar.zip"
   name "ByteBar"
