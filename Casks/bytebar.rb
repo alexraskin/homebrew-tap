@@ -1,6 +1,6 @@
 cask "bytebar" do
-  version "0.0.2"
-  sha256 "5459383294fe8dbb31e9487c98a6a42d20a71dd375c6026103de1918005824c8"
+  version "0.0.3"
+  sha256 "d8c42dcfaad8243cfaca23d7d48b04abedf66fabb57e6ca9285afdecab2a2c82"
 
   url "https://github.com/alexraskin/ByteBar/releases/download/v#{version}/ByteBar.zip"
   name "ByteBar"
@@ -10,4 +10,9 @@ cask "bytebar" do
   depends_on macos: :sonoma
 
   app "ByteBar.app"
+
+  uninstall quit:       "com.alexraskin.bytebar",
+            on_upgrade: :quit
+
+  zap trash: "~/Library/Containers/com.alexraskin.bytebar"
 end
